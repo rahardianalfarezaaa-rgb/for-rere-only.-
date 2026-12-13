@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#171526" />
+<title>For Rere — One Chapter Down</title>
+<style>
+  :root{--bg:#171526;--cream:#f5eddf;--muted:#c5bbcf;--pink:#f0b9c9;--gold:#e8d2a4}
+  *{box-sizing:border-box} html{scroll-behavior:smooth}
+  body{margin:0;min-height:100vh;color:var(--cream);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 0%,#37304b 0%,#211e35 42%,var(--bg) 78%);overflow-x:hidden}
+  .stars,.stars:before,.stars:after{position:fixed;inset:0;pointer-events:none;content:"";background-image:radial-gradient(1px 1px at 12% 18%,#fff 98%,transparent),radial-gradient(1px 1px at 78% 12%,#f8dfe9 98%,transparent),radial-gradient(1px 1px at 43% 34%,#fff 98%,transparent),radial-gradient(1px 1px at 91% 58%,#fff 98%,transparent),radial-gradient(1px 1px at 22% 72%,#f8dfe9 98%,transparent),radial-gradient(1px 1px at 65% 83%,#fff 98%,transparent);background-size:360px 310px;opacity:.55;animation:twinkle 5s ease-in-out infinite alternate}
+  .stars:before{transform:translate(90px,40px) scale(1.2);opacity:.4}.stars:after{transform:translate(-40px,100px) scale(.8);opacity:.5;animation-delay:2s}
+  @keyframes twinkle{to{opacity:.2}}
+  main{position:relative;z-index:1;width:min(760px,calc(100% - 36px));margin:auto;padding:76px 0 48px;text-align:center}
+  .eyebrow{font:11px/1.5 Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+  h1{font-size:clamp(43px,9vw,76px);font-weight:400;line-height:1.02;margin:24px 0 18px;letter-spacing:-.045em}
+  h1 em{color:var(--pink);font-weight:400}
+  .intro{max-width:490px;margin:0 auto;color:var(--muted);font:15px/1.9 Arial,sans-serif}
+  .rule{width:56px;height:1px;background:var(--gold);opacity:.7;margin:34px auto}
+  button{border:1px solid #d8c4d4;background:transparent;color:var(--cream);padding:14px 23px;border-radius:99px;font:11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;transition:.25s}
+  button:hover{background:var(--cream);color:var(--bg);transform:translateY(-2px)}
+  #letter{display:none;text-align:left;margin:52px auto 0;max-width:620px;padding:clamp(25px,6vw,48px);border:1px solid #ffffff25;border-radius:5px;background:linear-gradient(145deg,#ffffff0c,#ffffff04);box-shadow:0 25px 80px #08071355;animation:rise .8s ease both}
+  #letter.show{display:block}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  .letter-kicker{font:10px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:var(--pink)}
+  h2{font-size:clamp(27px,5vw,39px);font-weight:400;margin:17px 0 25px;line-height:1.2}
+  .copy{font-size:17px;line-height:1.95;color:#eee5e4}.copy p{margin:0 0 19px}
+  .signature{margin-top:32px;color:var(--pink);font-size:22px;font-style:italic}
+  .closing{margin:55px auto 0;max-width:540px;color:var(--muted);font:12px/2 Arial,sans-serif;letter-spacing:.06em}
+  .closing strong{display:block;color:var(--cream);font:italic clamp(25px,5vw,36px) Georgia,serif;letter-spacing:0;margin-top:12px}
+  footer{margin-top:55px;color:#93899f;font:10px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+  @media(max-width:480px){main{padding-top:60px}.copy{font-size:16px}#letter{margin-top:38px}}
+</style>
+</head>
+<body>
+<div class="stars" aria-hidden="true"></div>
+<main>
+  <div class="eyebrow">a little note, just for you</div>
+  <h1>One chapter<br><em>down.</em></h1>
+  <p class="intro">For Rere — for everything you gave, every little thing you did, and the person you became along the way.</p>
+  <div class="rule"></div>
+  <button id="openBtn" type="button">Open your letter&nbsp; ✦</button>
+
+  <article id="letter" aria-live="polite">
+    <div class="letter-kicker">to my favorite person</div>
+    <h2>Hey, you. You did it. ♡</h2>
+    <div class="copy">
+      <p>Selamat demisioner, sayangku.</p>
+      <p>Akhirnya satu perjalanan yang mungkin penuh cerita, capek, tawa, tanggung jawab, dan banyak hal yang nggak selalu mudah, sampai juga di titik ini.</p>
+      <p>Aku cuma mau bilang: thank you for showing up, for trying, and for giving a part of yourself to everything you cared about. Mungkin nggak semua hal berjalan sesuai harapan, dan mungkin ada banyak hal yang cuma kamu sendiri yang tahu seberapa berat rasanya. But I hope you never forget that all of it meant something.</p>
+      <p> sekarang waktunya kamu istirahat sebentar, menikmati apa yang sudah kamu lewati, dan memberi ruang buat diri sendiri untuk tumbuh ke hal-hal baru. Jangan pernah merasa harus selalu kuat atau selalu punya jawaban. Pelan-pelan juga nggak apa-apa. You have so much more ahead of you.</p>
+      <p>Whatever comes next, I hope you keep choosing things that make you happy, keep believing in yourself, and never make yourself feel small. Aku akan selalu dukung kamu, di setiap versi diri kamu dan di setiap langkah yang kamu ambil.</p>
+      <p>And please, be proud of yourself. Because I am. So, so proud of you.</p>
+    </div>
+    <div class="signature">always cheering for you,</div>
+    <div style="font:14px Arial,sans-serif;color:var(--cream);margin-top:8px">your biggest fan ♡</div>
+  </article>
+
+  <div class="closing">This may be the end of one role, but it is never the end of your story.<strong>I'm always proud of you.</strong></div>
+  <footer>made with love · for rere</footer>
+</main>
+<script>
+  const button = document.getElementById('openBtn');
+  const letter = document.getElementById('letter');
+  button.addEventListener('click', () => {
+    letter.classList.add('show');
+    button.textContent = 'Your letter is open ♡';
+    button.disabled = true;
+    letter.scrollIntoView({behavior:'smooth', block:'start'});
+  });
+</script>
+</body>
+</html>
